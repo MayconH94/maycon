@@ -37,4 +37,13 @@ export const projetos: Projeto[] = [
     imagem: '/projetos/Zentask.png',
     linkDemo: 'https://tasklist-two-tau.vercel.app/',
   },
+
+   {titulo: 'BelaCore — agenda online',
+    categoria: 'Aplicativo Web / Produtividade / Gestão de studio',
+    descricao:
+      'Aplicativo para organizar o dia em um só lugar: tarefas por prioridade, cronômetro Pomodoro para manter o foco, bloco de notas rápido e estatísticas para acompanhar a sua evolução. Projeto próprio, desenvolvido do zero.',
+    beneficios: ['Foco com Pomodoro integrado', 'Tarefas organizadas por dia', 'Estatísticas da sua rotina'],
+    imagem: '/projetos/BelaCore.png',
+    linkDemo: 'https://www.belacore.com.br//',
+  },
 ]
